@@ -32,13 +32,15 @@
 
 ## 🚀 Featured Projects
 
-### 🧠 Digital Twin Platform
+### 🧠 [Digital Twin Platform](https://github.com/srinidhi-iiitl/Hack-TI)
 AI-powered full-stack platform providing personalized recommendations across health, finance, career and productivity through ML-based predictions, Gemini AI and secure REST APIs.
+
+[GitHub](https://github.com/srinidhi-iiitl/Hack-TI) | [Live Demo](https://digitaltwin-frontend-7xpq.onrender.com/)
 
 ### 📄 [ResAi](https://github.com/srinidhi-iiitl/ai-resume-matcher)
 AI-powered resume matching application using NLP, TF-IDF and cosine similarity to automate resume screening.
 
-### 🎬 Movie Ticket Booking System
+### 🎬 [Movie Ticket Booking System](https://github.com/khushi964/ticketBookingSystem)
 Full-stack booking application featuring secure authentication, seat reservation and availability management.
 
 ### 🎵 MoodMusic
@@ -50,15 +52,13 @@ Intelligent music recommendation system using real-time facial emotion recogniti
 - 🚀 **Amazon ML Summer School Selectee** — Selected from 130,000+ participants nationwide.
 - 🏅 **Top 5 Finalist — Texas Instruments WISE Hackathon 2026** — Selected from 20,000+ participants.
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=srinidhi-iiitl&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srinidhi-iiitl&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 🤝 Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saisrinidhi/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srinidhi-iiitl)
+
 
 ---
 
